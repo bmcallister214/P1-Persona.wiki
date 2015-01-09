@@ -1,1 +1,1 @@
-Designer, Crafter, Coffee, Movies, Music
+Designer, Crafter, Coffee, Movies, Music, Photography, Illustrator, Sleep, Workout, Kitten, Quiet, Shy, Fun, Trustworthy, Student, DIYer, Books, Tall, Lazy, Nail Polish, Graphic, Caffeine, Film, Art, Cook, Nerdy, Piercings, Tattoos, Comfy, Semi-organized, Careful, Curious, Simple, Playful, Worker, Internet, Researcher, Responsible, Sweet, Independent, Reliable, Caring, Maker, Creator, Stubborn, Chocoholic, Multi-tasker, Helper, Decorator, Collector, Thinker.
